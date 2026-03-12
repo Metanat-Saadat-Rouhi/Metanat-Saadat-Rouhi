@@ -4,7 +4,7 @@ Machine Learning Engineer focused on Computer Vision and Medical Imaging.
 
 M.Sc. candidate in Computer Simulation in Science (CSIS) at Bergische Universität Wuppertal with experience in deep learning, GPU computing, and HPC systems for large-scale medical imaging analysis.
 
-## Research Interests
+## Interests
 
 - Computer Vision
 - Medical Image Analysis
