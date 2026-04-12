@@ -5,7 +5,7 @@
 ---
 
 ### 🧬 About Me
-I am an M.Sc. candidate in **Computer Simulation in Science (CSIS)** with a deep focus on bridging the gap between advanced Deep Learning and High-Performance Systems. I build scalable pipelines for medical image analysis, focusing on GPU acceleration and parallel computing to handle massive neuroimaging datasets.
+I am an M.Sc. candidate in **Computer Simulation in Science (CSIS)** with a current deep focus on bridging the gap between advanced Deep Learning and High-Performance Systems. I build scalable pipelines for medical image analysis, focusing on GPU acceleration and parallel computing to handle massive neuroimaging datasets.
 
 - 🔭 **Currently focusing on:** Scalable 3D medical image segmentation and HPC-accelerated training.
 - ⚡ **Core Strength:** Optimizing AI workloads for hardware efficiency (CUDA/C++/HPC).
@@ -32,7 +32,7 @@ I am an M.Sc. candidate in **Computer Simulation in Science (CSIS)** with a deep
 
 #### 👁️ Computer Vision & Production AI
 * **[YOLO Production Pipeline](https://github.com/Metanat-Saadat-Rouhi/yolo-production-pipeline)** *End-to-end detection system featuring automated data ingestion and model serving.*
-* **[Medical Image ROI Detection Tool](https://github.com/Metanat-Saadat-Rouhi/image-segmentation-gui)** *Desktop GUI (PyQt6) for automated ROI detection and manual refinement in neuroimaging.*
+* **[Medical Image ROI Detection Tool](https://github.com/Metanat-Saadat-Rouhi/image-segmentation-gui)** *Desktop GUI (PyQt) for automated ROI detection and manual refinement in neuroimaging.*
 
 #### 🏗️ Machine Learning Systems
 * **[Vector-Bridge](https://github.com/Metanat-Saadat-Rouhi/Vector-Bridge)** *Advanced vector embedding and retrieval system for scalable ML applications.*
