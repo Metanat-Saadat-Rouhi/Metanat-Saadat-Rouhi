@@ -7,7 +7,7 @@
 ### 🧬 About Me
 I am an M.Sc. candidate in **Computer Simulation in Science (CSIS)** with a current deep focus on bridging the gap between advanced Deep Learning and High-Performance Systems. I build scalable pipelines for medical image analysis, focusing on GPU acceleration and parallel computing to handle massive neuroimaging datasets.
 
-- 🔭 **Currently focusing on:** Scalable 3D medical image segmentation and HPC-accelerated training.
+- 🔭 **Currently focusing on:** Scalable 3D medical image segmentation using U-net and HPC-accelerated training.
 - ⚡ **Core Strength:** Optimizing AI workloads for hardware efficiency (CUDA/C++/HPC).
 - 🎓 **Education:** Bergische Universität Wuppertal - M.Sc. Computer Simulation in Science.
 
