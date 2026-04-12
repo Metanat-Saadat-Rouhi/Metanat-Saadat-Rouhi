@@ -37,13 +37,6 @@ I am an M.Sc. candidate in **Computer Simulation in Science (CSIS)** with a curr
 #### 🏗️ Machine Learning Systems
 * **[Vector-Bridge](https://github.com/Metanat-Saadat-Rouhi/Vector-Bridge)** *Advanced vector embedding and retrieval system for scalable ML applications.*
 * **[E-Commerce ML System](https://github.com/Metanat-Saadat-Rouhi/ecommerce-ml-system)** *A complete lifecycle ML project focusing on recommendation logic and user churn.*
-
----
-
-### 📊 GitHub Stats
-![Matanat's GitHub stats](https://github-readme-stats.vercel.app/api?username=Metanat-Saadat-Rouhi&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Metanat-Saadat-Rouhi&layout=compact&theme=transparent)
-
 ---
 
 ### 📫 Connect with Me
